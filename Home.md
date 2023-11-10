@@ -2,10 +2,64 @@
 
 ![](https://arunp77.github.io/Arun-Kumar-Pandey/assets/img/Profile-2.png)
 
-## About
+## Introduction
+Welcome to my GitHub Wiki, where you can explore my professional journey, skills, and projects. I am Arun, a Freelance Data Consultant with a background in astrophysics. This Wiki serves as a central hub for information about my expertise, programming skills, and the exciting projects I've been a part of.
 
-As a data enthusiast, I have always been fascinated by the power of data to reveal hidden insights and drive impactful decisions. With a passion for problem-solving and a strong technical background, I am dedicated to leveraging data-driven approaches to tackle complex challenges and drive innovation. Whether it's building predictive models, designing experiments, or visualizing data, I am always eager to explore new techniques and tools to improve my skills and deepen my understanding of the field. Ultimately, my goal is to use my expertise in data science to make a positive impact on society and help organizations make more informed and effective decisions.
+## Table of Contents
+- [About Me](#about-me)
+- [Skills](#skills)
+- [Projects](#projects)
+- [Contact](#contact)
 
-## Visit my portfolio
+## About Me
+I am currently based in Mainz, Germany, working as a Freelance Data Consultant. My academic background includes a Ph.D. in astrophysics, and I have extensive experience as a postdoctoral research fellow at various renowned research centers globally. My expertise lies in working with astrophysical datasets and developing models for the early universe.
 
-https://arunp77.github.io/Arun-Kumar-Pandey/
+## Skills
+### Programming
+- Python
+- HTML & CSS
+- Mathematica
+
+### Libraries
+- Numpy, Pandas, Seaborn, Matplotlib
+- Statsmodels, Scipy, Plotly, scikit-learn, PyTorch, xarray
+
+### Data Science
+- Linear & Logistic Regression
+- Decision Trees
+- ARIMA
+
+### Version Control
+- Git, GitHub
+
+### Database & Tools
+- SQL, BigQuery, MySQL, DataLake
+- Apache Airflow, Snowflake, ETL processes
+- AWS Lambda, Glue, Athena
+- GCP, Apache NiFi
+
+### Operating Systems
+- Linux, Windows, macOS
+
+### Web Development
+- HTML & CSS
+
+### Documentation
+- LaTeX, MS Word, Mac Pages
+
+### Data Engineering
+- Data warehouse, Data lake
+
+## Projects
+Explore some of the exciting projects I've worked on:
+1. [Project 1](#link-to-project1)
+2. [Project 2](#link-to-project2)
+3. [Project 3](#link-to-project3)
+
+## Contact
+Feel free to reach out to me:
+- Email: [arunp77@gmail.com](mailto:arunp77@gmail.com)
+- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/arunp77/)
+- GitHub: [Your GitHub Profile](https://github.com/arunp77)
+
+Thank you for visiting my GitHub Wiki! 😊
