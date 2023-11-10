@@ -1,4 +1,4 @@
-# Customer Sidebar
+# Sidebar
 
 ## Navigation
 - [About Me](#about-me)
