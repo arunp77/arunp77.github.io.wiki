@@ -52,9 +52,10 @@ I am currently based in Mainz, Germany, working as a Freelance Data Consultant. 
 
 ## Projects
 Explore some of the exciting projects I've worked on:
-1. [Project 1](#link-to-project1)
-2. [Project 2](#link-to-project2)
-3. [Project 3](#link-to-project3)
+1. [All data engineering projects](https://arunp77.github.io/Arun-Kumar-Pandey/Data-engineering.html)
+2. [Project 1](https://arunp77.github.io/Arun-Kumar-Pandey/portfolio-details-6.html)
+3. [Project 2](https://arunp77.github.io/Arun-Kumar-Pandey/portfolio-details-7.html)
+4. [Project 3](https://arunp77.github.io/Arun-Kumar-Pandey/portfolio-details-8.html)
 
 ## Contact
 Feel free to reach out to me:
